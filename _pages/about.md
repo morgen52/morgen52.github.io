@@ -37,6 +37,7 @@ I have published 14+ papers at leading venues, spanning ICML, ICLR, EMNLP, EACL,
 </figure>
 
 # 🔥 News
+- *Jun. 2026*: 🎉🎉🎉 I received the Presidential Scholarship of Peking University (highest honor for Ph.D. students at Peking University)!
 - *May. 2026*: 🎉🎉🎉 Our paper on flexible agentic web service interface was accepted by ICML 2026!
 - *Mar. 2026*: 🎉🎉🎉 Our [**ThinkSync-AI team**](https://www.think-sync.ai/) open-sourced [OpenWebClaw](https://github.com/ThinkSync-AI/OpenWebClaw/), a **web-native** AI agent built for **personalized** and **long-running** web tasks, with **self-revolution** driven by continuously evolving skills, memories, and experience.
 - *Mar. 2026*: 🎉🎉🎉 Our paper "From Task to Tutorial" was accepted by FSE 2026!
@@ -104,6 +105,7 @@ I have published 14+ papers at leading venues, spanning ICML, ICLR, EMNLP, EACL,
 
 # 🎖 Selected Awards
 
+- Presidential Scholarship of Peking University (highest honor for Ph.D. students at Peking University) (2026)
 - Merit Student, Peking University (2025)
 - Tencent(腾讯) Scholarship, School of Computer Science, Peking University (2025)
 - Award for Scientific Research, Peking University (2024)
