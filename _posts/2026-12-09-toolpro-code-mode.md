@@ -1,14 +1,14 @@
 ---
 layout: research-post
-title: "ToolPro: Code Mode for Web Services and MCP"
-description: "ToolPro (ICML 2026) is an early systems study of programmatic tool calling (PTC) for Web services. Agents orchestrate tool calls in code across service interfaces, including HTTP APIs and MCP over HTTP."
+title: "ToolPro: Code Mode for Tool Orchestration"
+description: "An agent can combine MCP tools, Web APIs, and local functions in one program. ToolPro (ICML 2026) studies how to make this style of programmatic tool calling (PTC) work."
 permalink: /blog/toolpro-code-mode/
 paper_url: https://proceedings.mlr.press/v306/liu26cb.html
 preprint_url: https://arxiv.org/abs/2606.19992
 citation_anchor: cite-toolpro
 ---
 
-**How can agents use code to orchestrate tool calls to Web services?** ToolPro (ICML 2026) is an early systems study of **Code Mode**, also called **programmatic tool calling (PTC)**. We make the generated program a first-class interface for tool-facing Web services, including conventional HTTP APIs exposed as tools and MCP servers that expose tools over HTTP. A service-side runtime can then validate, execute, and optimize the workflow as a unit.
+**An agent can call an MCP tool, query a Web API, and run a local function in the same program.** Code lets the agent pass results between those calls, branch on what comes back, and loop over data. This is **Code Mode**, also called **programmatic tool calling (PTC)**. ToolPro (ICML 2026) studies how to make the resulting tool program something a runtime can validate, execute, and optimize.
 
 Consider an agent that searches for hotels, retrieves details for each result, filters by price, and ranks by rating. With stepwise tool calling, the agent invokes each endpoint and coordinates the workflow from the client. With ToolPro, the agent submits code that expresses the workflow directly, including loops, branches, joins, and dependencies between calls. The service-side runtime executes the program against the underlying tools and returns its result.
 
@@ -30,7 +30,7 @@ The paper instantiates ToolPro over MCP-style service interfaces, compares it wi
 
 ## Where it fits in Code Mode
 
-[CodeAct](https://proceedings.mlr.press/v235/wang24h.html) studied executable code as an agent action space. [Cloudflare's Code Mode](https://blog.cloudflare.com/code-mode/) and [Anthropic's MCP code execution](https://www.anthropic.com/research/code-execution-with-mcp) showed how agents can compose MCP tool calls in generated code. ToolPro brings this model of tool use to the service boundary: **the tool program becomes a first-class object submitted to a tool-facing Web service**, whether its operations are exposed through conventional HTTP APIs or through MCP over HTTP. The service-side runtime can enforce execution constraints, manage effects across repairs, and decide when to consolidate calls.
+[CodeAct](https://proceedings.mlr.press/v235/wang24h.html) studied executable code as an agent action space. [Cloudflare's Code Mode](https://blog.cloudflare.com/code-mode/) and [Anthropic's MCP code execution](https://www.anthropic.com/research/code-execution-with-mcp) showed how agents can compose MCP tool calls in generated code. ToolPro brings this model of tool use to the service boundary: **the agent can submit a whole tool program to a runtime in one step.** The program can compose operations exposed as callable tools. For workflows that run on the service side, the runtime can enforce execution constraints, manage effects across repairs, and decide when to consolidate calls.
 
 ## Cite ToolPro
 
