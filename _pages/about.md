@@ -37,9 +37,10 @@ I have published 14+ papers at leading venues, spanning NeurIPS, ICML, ICLR, EMN
 </figure>
 
 # 🔥 News
-- *Dec. 2026*: My work on **HY3 and HY4** focuses on developing models that generalize across agent scaffolds, building the infrastructure that supports this work, and pursuing **recursive self-improvement (RSI)**.
-- *Dec. 2026*: I started a [research blog](/blog/) with a note on [ToolPro and Code Mode for tool orchestration](/blog/toolpro-code-mode/).
-- *2026*: Two papers I co-authored were accepted at **NeurIPS 2026**. [MindLoom](https://neurips.cc/virtual/2026/poster/155952) studies compositional reasoning data synthesis, and [EnvFaultBench](https://neurips.cc/virtual/2026/poster/139835) evaluates how coding agents diagnose and fix software environment faults.
+- *Nov. 2026*: 🎉🎉🎉 [Hy4](https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/) was released! Across Hy3 and Hy4, I work on model generalization across agent scaffolds, the supporting infrastructure, and recursive self-improvement (RSI).
+- *Sep. 2026*: 🎉🎉🎉 Our papers [MindLoom](https://neurips.cc/virtual/2026/poster/155952) and [EnvFaultBench](https://neurips.cc/virtual/2026/poster/139835) were accepted by NeurIPS 2026!
+- *Aug. 2026*: 🎉🎉🎉 [Hy4 Preview](https://www.tencent.com/tencent-releases-and-open-sources-tencent-hy4-preview/) was released!
+- *Jul. 2026*: 🎉🎉🎉 [Hy3](https://www.tencent.com/tencent-hunyuan-officially-releases-hy3-advancing-agent-capabilities-and-deeper-product-integration/) was released!
 - *Jun. 2026*: 🎉🎉🎉 I received the Presidential Scholarship of Peking University (highest honor for Ph.D. students at Peking University)!
 - *May. 2026*: 🎉🎉🎉 Our paper on flexible agentic web service interface was accepted by ICML 2026!
 - *Mar. 2026*: 🎉🎉🎉 Our [**ThinkSync-AI team**](https://www.think-sync.ai/) open-sourced [OpenWebClaw](https://github.com/ThinkSync-AI/OpenWebClaw/), a **web-native** AI agent built for **personalized** and **long-running** web tasks, with **self-revolution** driven by continuously evolving skills, memories, and experience.
