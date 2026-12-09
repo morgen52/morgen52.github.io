@@ -1,21 +1,24 @@
 ---
-layout: default
+layout: research-post
 title: "ToolPro and Code Mode: What Happens When a Tool Program Retries a Write?"
 description: "How ToolPro (ICML 2026) fits into programmatic tool calling, with server-side WebAssembly execution, effect-aware replay, and a comparison with CodeAct and MCP Code Mode."
 permalink: /blog/toolpro-code-mode/
+paper_url: https://proceedings.mlr.press/v306/liu26cb.html
+preprint_url: https://arxiv.org/abs/2606.19992
+citation_anchor: cite-toolpro
 ---
-
-# {{ page.title }}
-
-Mugeng Liu · December 9, 2026
-
-[ICML 2026 paper](https://proceedings.mlr.press/v306/liu26cb.html) · [arXiv](https://arxiv.org/abs/2606.19992) · [BibTeX](#cite-toolpro) · [Blog]({{ '/blog/' | relative_url }})
 
 Code Mode, also called **programmatic tool calling (PTC)**, lets an agent write a program that calls tools, passes intermediate results between calls, and uses loops or branches. **ToolPro** studies what happens when that program runs close to the service and modifies persistent state. In particular, what happens if a write succeeds but the response is lost?
 
 ## A write succeeded. What should the retry do?
 
 Suppose an agent runs a program that looks up a customer, creates a support ticket, then attaches a diagnostic report. The ticket creation succeeds, but the response is lost before the agent learns the ticket ID. Blindly rerunning the workflow can create two tickets. A runtime with effect-aware replay can reuse the outcome of the completed write under its execution protocol, so the workflow can continue with a single ticket.
+
+<ol class="retry-flow" aria-label="Example of replay after a lost response">
+  <li><strong>Write succeeds</strong><span>The service creates a ticket.</span></li>
+  <li><strong>Response is lost</strong><span>The agent retries the program.</span></li>
+  <li><strong>Replay reuses the result</strong><span>The program continues with the original ticket ID.</span></li>
+</ol>
 
 ToolPro treats the tool program as a service interface. It uses explicit effect types and effect-aware replay to provide exactly-once execution for supported state-modifying calls within its runtime. It executes programs in a server-side WebAssembly sandbox and uses a profile-driven policy to choose between program execution and stepwise calls. In the paper's evaluated workflows, the maximum observed reductions were **53.4% in end-to-end latency** and **96.1% in client-side traffic**. See the [paper](https://proceedings.mlr.press/v306/liu26cb.html) for the execution protocol and evaluation conditions.
 

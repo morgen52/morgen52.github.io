@@ -1,0 +1,22 @@
+---
+layout: research-blog
+---
+<main class="frame">
+  <article class="reading-column">
+    <header class="post-header">
+      <a class="back-link" href="{{ '/blog/' | relative_url }}">← All posts</a>
+      <h1>{{ page.title | escape }}</h1>
+      <p class="post-meta">Mugeng Liu <span aria-hidden="true">·</span> <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %d, %Y" }}</time></p>
+      {% if page.paper_url %}
+      <div class="paper-links">
+        <a class="paper-primary" href="{{ page.paper_url }}">Read the ICML paper ↗</a>
+        {% if page.preprint_url %}<a href="{{ page.preprint_url }}">arXiv ↗</a>{% endif %}
+        {% if page.citation_anchor %}<a href="#{{ page.citation_anchor }}">BibTeX ↓</a>{% endif %}
+      </div>
+      {% endif %}
+    </header>
+    <div class="post-body">
+      {{ content }}
+    </div>
+  </article>
+</main>
