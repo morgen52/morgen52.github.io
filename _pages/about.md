@@ -21,7 +21,7 @@ Hi there!👋 I am **LIU Mugeng**, a Ph.D. candidate at the School of Computer S
 
 My research lies at the intersection of **artificial intelligence** and **software engineering/systems**. My current core agenda is **agent harness**: the systems layer around LLM agents that turns model capability into reliable real-world applications.
 
-I have published 14+ papers at leading venues, spanning ICML, ICLR, EMNLP, EACL, SIGIR, WWW, ICSE, FSE, and TOSEM. Beyond publications, I lead and contribute to real-world agent and AI systems, mainly in [ThinkSync AI](https://www.think-sync.ai/) product systems such as OpenWebClaw, SparkBox, WebAct, and ThinkX, and deployed educational AI systems such as ATMOS.
+I have published 14+ papers at leading venues, spanning NeurIPS, ICML, ICLR, EMNLP, EACL, SIGIR, WWW, ICSE, FSE, and TOSEM. Beyond publications, I lead and contribute to real-world agent and AI systems, mainly in [ThinkSync AI](https://www.think-sync.ai/) product systems such as OpenWebClaw, SparkBox, WebAct, and ThinkX, and deployed educational AI systems such as ATMOS.
 
 # 🔍 Research Interests
 <figure id="research-interests" class="research-interest-figure">
@@ -37,6 +37,9 @@ I have published 14+ papers at leading venues, spanning ICML, ICLR, EMNLP, EACL,
 </figure>
 
 # 🔥 News
+- *Dec. 2026*: My work on **HY3 and HY4** focuses on developing models that generalize across agent scaffolds, building the infrastructure that supports this work, and pursuing **recursive self-improvement (RSI)**.
+- *Dec. 2026*: I started a [research blog](/blog/) with a note on [ToolPro and Code Mode for tool orchestration](/blog/toolpro-code-mode/).
+- *2026*: Two papers I co-authored were accepted at **NeurIPS 2026**. [MindLoom](https://neurips.cc/virtual/2026/poster/155952) studies compositional reasoning data synthesis, and [EnvFaultBench](https://neurips.cc/virtual/2026/poster/139835) evaluates how coding agents diagnose and fix software environment faults.
 - *Jun. 2026*: 🎉🎉🎉 I received the Presidential Scholarship of Peking University (highest honor for Ph.D. students at Peking University)!
 - *May. 2026*: 🎉🎉🎉 Our paper on flexible agentic web service interface was accepted by ICML 2026!
 - *Mar. 2026*: 🎉🎉🎉 Our [**ThinkSync-AI team**](https://www.think-sync.ai/) open-sourced [OpenWebClaw](https://github.com/ThinkSync-AI/OpenWebClaw/), a **web-native** AI agent built for **personalized** and **long-running** web tasks, with **self-revolution** driven by continuously evolving skills, memories, and experience.
@@ -60,6 +63,8 @@ I have published 14+ papers at leading venues, spanning ICML, ICLR, EMNLP, EACL,
 
 # 📝 Selected Publications 
 
+- Shen, Haiyang, Guo, Taian, Chen, Xuanzhong, **Liu, Mugeng**, *et al.* “MindLoom: Composing Thought Modes for Frontier-Level Reasoning Data Synthesis.” *(NeurIPS 2026)*. [Paper](https://neurips.cc/virtual/2026/poster/155952)
+- Zhong, Siqi, Shen, Haiyang, **Liu, Mugeng**, Pan, Chongyang, and Ma, Yun. “EnvFaultBench: Benchmarking LLM Agents on Software Environment-Fault Troubleshooting.” *(NeurIPS 2026, Evaluations and Datasets Track)*. [Paper](https://neurips.cc/virtual/2026/poster/139835)
 - **Liu, Mugeng**, *et al.* "Beyond Static Endpoints: Tool Programs as an Interface for Flexible Agentic Web Services." *(ICML 2026, CCF-A)*. [Paper](https://proceedings.mlr.press/v306/liu26cb.html) · [ToolPro and Code Mode](/blog/toolpro-code-mode/)
 - **Liu, Mugeng**, *et al.* "ROGA: Scaling Generalist Agents for Office Productivity Tasks via Tool Generation" *Proceedings of the Fourteenth International Conference on Learning Representations. (ICLR 2026, CCF-A)*.  \[[Paper](https://openreview.net/forum?id=KTyLxtODB9)\]
 - **Liu, Mugeng**, *et al.* "A First Look at Bugs in LLM Inference Engines." *ACM Transactions on Software Engineering and Methodology (TOSEM 2026, CCF-A)*. \[[Paper](https://doi.org/10.1145/3788873)\] \[[Repo](https://github.com/infbug/bugs-in-LLM-inference-engines)\]
