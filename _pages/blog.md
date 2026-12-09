@@ -12,12 +12,11 @@ permalink: /blog/
   <ul class="post-list">
     {% for post in site.posts %}
       <li>
-        <a class="post-card{% if post.url == '/blog/toolpro-code-mode/' %} post-card--toolpro{% endif %}" href="{{ post.url | relative_url }}">
+        <article class="post-card{% if post.url == '/blog/toolpro-code-mode/' %} post-card--toolpro{% endif %}">
           <div class="post-card-copy">
             <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
-            <h2>{{ post.title | escape }}</h2>
+            <h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
             <p>{{ post.description | escape }}</p>
-            <span class="post-read">Read article <span aria-hidden="true">→</span></span>
           </div>
           {% if post.url == '/blog/toolpro-code-mode/' %}
           <div class="interface-visual" aria-hidden="true">
@@ -26,7 +25,7 @@ permalink: /blog/
             <div class="visual-service"><span>Service runtime</span><strong>Check · execute · replay</strong></div>
           </div>
           {% endif %}
-        </a>
+        </article>
       </li>
     {% endfor %}
   </ul>
