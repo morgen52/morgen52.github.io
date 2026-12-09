@@ -1,0 +1,27 @@
+---
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% include seo.html %}
+  <link rel="stylesheet" href="{{ '/assets/css/research-blog.css' | relative_url }}">
+</head>
+<body class="research-blog">
+  <header class="site-header">
+    <nav class="frame" aria-label="Main navigation">
+      <a class="wordmark" href="{{ '/' | relative_url }}">Mugeng Liu</a>
+      <div class="site-links">
+        <a href="{{ '/#-selected-publications' | relative_url }}">Publications</a>
+        <a href="{{ '/blog/' | relative_url }}"{% if page.url == '/blog/' %} aria-current="page"{% endif %}>Blog</a>
+      </div>
+    </nav>
+  </header>
+  {{ content }}
+  <footer class="frame site-footer">
+    <a href="{{ '/' | relative_url }}">Mugeng Liu</a>
+    <a href="{{ '/blog/' | relative_url }}">Research blog</a>
+  </footer>
+</body>
+</html>
