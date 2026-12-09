@@ -60,7 +60,7 @@ I have published 14+ papers at leading venues, spanning ICML, ICLR, EMNLP, EACL,
 
 # 📝 Selected Publications 
 
-- **Liu, Mugeng**, *et al.* "Beyond Static Endpoints: Tool Programs as an Interface for Flexible Agentic Web Services." *(ICML 2026, CCF-A)*.
+- **Liu, Mugeng**, *et al.* "Beyond Static Endpoints: Tool Programs as an Interface for Flexible Agentic Web Services." *(ICML 2026, CCF-A)*. [Paper](https://proceedings.mlr.press/v306/liu26cb.html) · [ToolPro and Code Mode](/blog/toolpro-code-mode/)
 - **Liu, Mugeng**, *et al.* "ROGA: Scaling Generalist Agents for Office Productivity Tasks via Tool Generation" *Proceedings of the Fourteenth International Conference on Learning Representations. (ICLR 2026, CCF-A)*.  \[[Paper](https://openreview.net/forum?id=KTyLxtODB9)\]
 - **Liu, Mugeng**, *et al.* "A First Look at Bugs in LLM Inference Engines." *ACM Transactions on Software Engineering and Methodology (TOSEM 2026, CCF-A)*. \[[Paper](https://doi.org/10.1145/3788873)\] \[[Repo](https://github.com/infbug/bugs-in-LLM-inference-engines)\]
 - **Liu, Mugeng**, *et al.* "WAB: Overcoming Memory, Network, and Security Walls in Native Agentic Browsers with WebAssembly." *The 1st International Workshop on Foundations and Architectures for the Agentic Web (FAAW @ WWW 2026)*. (To appear)
