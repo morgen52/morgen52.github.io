@@ -1,18 +1,18 @@
 ---
 layout: research-post
-title: "ToolPro: Tool Programs as a Service Interface"
-description: "What changes when an agent submits a workflow as a program? ToolPro (ICML 2026) studies how services can validate, execute, and optimize it."
+title: "ToolPro: Code Mode for MCP Tool Orchestration"
+description: "An early systems study of programmatic tool calling (PTC). ToolPro (ICML 2026) lets agents orchestrate MCP-style tool calls in code and gives services a runtime to validate, execute, and optimize those programs."
 permalink: /blog/toolpro-code-mode/
 paper_url: https://proceedings.mlr.press/v306/liu26cb.html
 preprint_url: https://arxiv.org/abs/2606.19992
 citation_anchor: cite-toolpro
 ---
 
-An agent that invokes a service endpoint by endpoint has to orchestrate the workflow from the client. If it needs to search for hotels, retrieve details for each result, filter by price, and rank by rating, it has to move intermediate data and decisions across the client–service boundary. **ToolPro asks what happens if the service accepts the workflow itself as an executable program.**
+**How can agents use code to orchestrate MCP tool calls?** ToolPro (ICML 2026) is an early systems study of **Code Mode**, also called **programmatic tool calling (PTC)**, for MCP-style web services. We make the generated tool program a first-class service interface so a runtime can validate, execute, and optimize the workflow as a unit.
 
-The agent submits a program whose operations are service calls and whose control flow expresses how those calls fit together. A single program can encode loops, branches, joins, intermediate results, and writes. The service can check and execute that program as a unit. This is the connection to **Code Mode**, also called **programmatic tool calling (PTC)**. ToolPro studies the interface and the runtime needed to make that pattern practical on the service side.
+Consider an agent that searches for hotels, retrieves details for each result, filters by price, and ranks by rating. With stepwise tool calling, the agent invokes each endpoint and coordinates the workflow from the client. With ToolPro, the agent submits code that expresses the workflow directly, including loops, branches, joins, and dependencies between calls. The service-side runtime executes the program against the underlying tools and returns its result.
 
-<p class="article-takeaway"><strong>The interface shift.</strong> An agent can submit the full workflow, and the service can decide how to execute it under a defined contract.</p>
+<p class="article-takeaway"><strong>The interface shift.</strong> One submission can express a whole MCP workflow. The service can check the program, enforce its execution contract, and decide when consolidation pays off.</p>
 
 ## What the system adds
 
@@ -30,7 +30,7 @@ The paper compares ToolPro with stepwise MCP-style calls and includes a stepwise
 
 ## Where it fits in Code Mode
 
-[CodeAct](https://proceedings.mlr.press/v235/wang24h.html) studied executable code as an agent action space. [Cloudflare's Code Mode](https://blog.cloudflare.com/code-mode/) and [Anthropic's MCP code execution](https://www.anthropic.com/research/code-execution-with-mcp) showed how agents can compose MCP tool calls in generated code. ToolPro studies a complementary design point: **the tool program becomes the interface object submitted to the service**, which gives the service a place to enforce execution constraints, manage effects across repairs, and choose when consolidation pays off.
+[CodeAct](https://proceedings.mlr.press/v235/wang24h.html) studied executable code as an agent action space. [Cloudflare's Code Mode](https://blog.cloudflare.com/code-mode/) and [Anthropic's MCP code execution](https://www.anthropic.com/research/code-execution-with-mcp) showed how agents can compose MCP tool calls in generated code. ToolPro brings this model of tool use to the service boundary: **the tool program becomes the interface object submitted to the service**, which gives the service a place to enforce execution constraints, manage effects across repairs, and choose when consolidation pays off.
 
 ## Cite ToolPro
 
