@@ -19,11 +19,15 @@ permalink: /blog/
             <p>{{ post.description | escape }}</p>
           </div>
           {% if post.url == '/blog/toolpro-code-mode/' %}
-          <div class="interface-visual" aria-hidden="true">
-            <div class="visual-program"><span>Agent</span><strong>Tool program</strong><small>Search · filter · rank</small></div>
-            <div class="visual-arrow">↓</div>
-            <div class="visual-service"><span>Service runtime</span><strong>Check · execute · replay</strong></div>
-          </div>
+          <figure class="interface-visual">
+            <figcaption>One program triages a repository</figcaption>
+            <ol class="visual-workflow">
+              <li><span>MCP tool</span><strong>List open pull requests</strong></li>
+              <li><span>HTTP API</span><strong>Fetch CI status for each PR</strong></li>
+              <li><span>Local function</span><strong>Group PRs with failing checks</strong></li>
+            </ol>
+            <p class="visual-result">Returns a report of failing PRs</p>
+          </figure>
           {% endif %}
         </article>
       </li>
