@@ -86,3 +86,46 @@ h1 { font-size: clamp(2.65rem, 6.5vw, 5.3rem); letter-spacing: -.045em; margin: 
   .site-links { gap: .85rem; }
   .retry-flow { grid-template-columns: 1fr; }
 }
+
+/* Research blog index */
+.blog-index { max-width: 1040px; }
+.blog-index .blog-intro h1 { font-size: clamp(2.7rem, 6vw, 4.7rem); }
+.blog-index .blog-intro p { margin-bottom: clamp(1.6rem, 5vw, 3rem); }
+.blog-index .post-list { max-width: none; }
+.blog-index .post-card {
+  padding: 0;
+  overflow: hidden;
+  border-radius: .65rem;
+}
+.post-card--toolpro { display: grid; grid-template-columns: 1.15fr 1fr; }
+.post-card-copy { padding: clamp(1.3rem, 4.2vw, 3.1rem); }
+.blog-index .post-card h2 { font-size: clamp(1.8rem, 4vw, 3.1rem); margin-block: .65rem 1rem; }
+.post-read { display: inline-block; margin-top: 1.5rem; font-size: .9rem; font-weight: 700; color: var(--accent); }
+.post-read span { margin-left: .25rem; }
+.post-card:hover .post-read { text-decoration: underline; }
+.interface-visual {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem 1.25rem;
+  color: #e7eee8;
+  background: #17382d;
+}
+.visual-program, .visual-service {
+  width: min(100%, 235px);
+  border-radius: .55rem;
+  padding: .75rem 1rem;
+}
+.visual-program { background: #f0f4e8; color: #17382d; }
+.visual-service { border: 1px solid #749186; background: #23483b; }
+.interface-visual span, .interface-visual strong, .interface-visual small { display: block; }
+.interface-visual span, .interface-visual small { font-size: .78rem; }
+.interface-visual strong { font-size: 1.05rem; line-height: 1.35; }
+.visual-arrow { padding-block: .25rem; font-size: 1.3rem; }
+.article-takeaway { padding: .9rem 1.1rem; border-left: 3px solid var(--accent); background: var(--panel); }
+
+@media (max-width: 680px) {
+  .post-card--toolpro { grid-template-columns: 1fr; }
+  .interface-visual { padding-block: 1.2rem; }
+}
